@@ -13,12 +13,12 @@
       "occt3d",
       "opencascade"
     ],
-    "stars": 3219,
+    "stars": 3222,
     "forks": 779,
-    "lastUpdated": "2026-11-28T05:02:48Z",
+    "lastUpdated": "2026-11-28T20:53:10Z",
     "mainLanguage": "C++",
     "license": "LGPL-2.1",
-    "openIssues": 379,
+    "openIssues": 380,
     "platforms": [
       "windows",
       "linux",
@@ -75,12 +75,12 @@
       "webgpu",
       "webxr"
     ],
-    "stars": 119585,
-    "forks": 37059,
-    "lastUpdated": "2026-11-28T06:33:19Z",
+    "stars": 119682,
+    "forks": 37070,
+    "lastUpdated": "2026-11-29T05:39:22Z",
     "mainLanguage": "JavaScript",
     "license": "MIT",
-    "openIssues": 404,
+    "openIssues": 403,
     "platforms": [
       "web",
       "mobile"
@@ -128,7 +128,7 @@
     ],
     "stars": 1778,
     "forks": 645,
-    "lastUpdated": "2026-11-27T09:06:50Z",
+    "lastUpdated": "2026-11-28T15:13:30Z",
     "mainLanguage": "Java",
     "license": "AGPL-3.0",
     "openIssues": 107,
@@ -177,12 +177,12 @@
       "qgis",
       "spatial-data"
     ],
-    "stars": 14902,
-    "forks": 3614,
-    "lastUpdated": "2026-11-28T04:27:08Z",
+    "stars": 14904,
+    "forks": 3613,
+    "lastUpdated": "2026-11-29T04:59:26Z",
     "mainLanguage": "C++",
     "license": "GPL-2.0",
-    "openIssues": 5531,
+    "openIssues": 5530,
     "platforms": [
       "windows",
       "linux",
@@ -206,9 +206,9 @@
       "rhinocommon",
       "wasm"
     ],
-    "stars": 776,
+    "stars": 777,
     "forks": 157,
-    "lastUpdated": "2026-11-23T16:22:02Z",
+    "lastUpdated": "2026-11-28T06:53:54Z",
     "mainLanguage": "C#",
     "license": "MIT",
     "openIssues": 17,
@@ -233,7 +233,7 @@
       "environmental-impact"
     ],
     "stars": 79,
-    "forks": 7,
+    "forks": 8,
     "lastUpdated": "2026-11-25T13:18:28Z",
     "mainLanguage": "Rust",
     "license": "Apache-2.0",
@@ -280,12 +280,12 @@
       "geometry",
       "ifcopenshell"
     ],
-    "stars": 3004,
+    "stars": 3007,
     "forks": 1023,
-    "lastUpdated": "2026-11-28T06:06:44Z",
+    "lastUpdated": "2026-11-28T18:24:39Z",
     "mainLanguage": "C++",
     "license": "LGPL-3.0",
-    "openIssues": 2153,
+    "openIssues": 2151,
     "platforms": [
       "windows",
       "linux",
@@ -497,7 +497,7 @@
     "lastUpdated": "2026-09-30T19:27:08Z",
     "mainLanguage": "TypeScript",
     "license": "MIT",
-    "openIssues": 2,
+    "openIssues": 3,
     "platforms": [
       "web"
     ],
@@ -684,7 +684,7 @@
     "description": "A web app and search engine for Environmental Product Declarations (EPDs).",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-11-28T06:49:13.954Z",
+    "lastUpdated": "2026-11-29T06:10:59.339Z",
     "license": "Unknown",
     "submissionDate": "2025-06-24",
     "submitterUsername": "aduverger",
@@ -867,7 +867,7 @@
     "name": "engine_components",
     "description": "No description provided",
     "stars": 767,
-    "forks": 229,
+    "forks": 230,
     "lastUpdated": "2026-11-27T07:29:42Z",
     "license": "MIT",
     "submissionDate": "2025-08-14",
@@ -877,7 +877,7 @@
       "web"
     ],
     "mainLanguage": "TypeScript",
-    "openIssues": 56
+    "openIssues": 57
   },
   {
     "url": "https://github.com/c-mellueh/SOM-Toolkit",
@@ -1096,9 +1096,9 @@
     ],
     "name": "p5.js",
     "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org",
-    "stars": 24439,
-    "forks": 3930,
-    "lastUpdated": "2026-11-28T05:41:23Z",
+    "stars": 24446,
+    "forks": 3931,
+    "lastUpdated": "2026-11-29T05:34:39Z",
     "license": "LGPL-2.1",
     "submissionDate": "2025-11-11",
     "submitterUsername": "boydhont",
@@ -1167,7 +1167,7 @@
     "description": "Free and open source software for mathematical and engineering calculations.",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-11-28T06:49:13.956Z",
+    "lastUpdated": "2026-11-29T06:10:59.402Z",
     "license": "Unknown",
     "submissionDate": "2026-01-08",
     "submitterUsername": "Proektsoftbg",
