@@ -13,12 +13,12 @@
       "occt3d",
       "opencascade"
     ],
-    "stars": 3237,
-    "forks": 785,
-    "lastUpdated": "2026-12-02T15:44:41Z",
+    "stars": 3240,
+    "forks": 787,
+    "lastUpdated": "2026-12-03T21:01:58Z",
     "mainLanguage": "C++",
     "license": "LGPL-2.1",
-    "openIssues": 399,
+    "openIssues": 402,
     "platforms": [
       "windows",
       "linux",
@@ -75,12 +75,12 @@
       "webgpu",
       "webxr"
     ],
-    "stars": 120084,
-    "forks": 37126,
-    "lastUpdated": "2026-12-02T20:25:22Z",
+    "stars": 120202,
+    "forks": 37140,
+    "lastUpdated": "2026-12-03T23:33:08Z",
     "mainLanguage": "JavaScript",
     "license": "MIT",
-    "openIssues": 412,
+    "openIssues": 410,
     "platforms": [
       "web",
       "mobile"
@@ -154,9 +154,9 @@
       "ladybug",
       "weather"
     ],
-    "stars": 240,
-    "forks": 66,
-    "lastUpdated": "2026-12-02T12:23:36Z",
+    "stars": 241,
+    "forks": 67,
+    "lastUpdated": "2026-12-03T05:47:52Z",
     "mainLanguage": "Python",
     "license": "AGPL-3.0",
     "openIssues": 8,
@@ -177,12 +177,12 @@
       "qgis",
       "spatial-data"
     ],
-    "stars": 14931,
-    "forks": 3614,
-    "lastUpdated": "2026-12-02T19:27:45Z",
+    "stars": 14938,
+    "forks": 3615,
+    "lastUpdated": "2026-12-03T22:15:11Z",
     "mainLanguage": "C++",
     "license": "GPL-2.0",
-    "openIssues": 5545,
+    "openIssues": 5514,
     "platforms": [
       "windows",
       "linux",
@@ -207,7 +207,7 @@
       "wasm"
     ],
     "stars": 779,
-    "forks": 158,
+    "forks": 157,
     "lastUpdated": "2026-12-02T17:35:19Z",
     "mainLanguage": "C#",
     "license": "MIT",
@@ -280,12 +280,12 @@
       "geometry",
       "ifcopenshell"
     ],
-    "stars": 3015,
-    "forks": 1023,
-    "lastUpdated": "2026-12-02T11:58:23Z",
+    "stars": 3016,
+    "forks": 1024,
+    "lastUpdated": "2026-12-03T23:25:38Z",
     "mainLanguage": "C++",
     "license": "LGPL-3.0",
-    "openIssues": 2180,
+    "openIssues": 2187,
     "platforms": [
       "windows",
       "linux",
@@ -405,7 +405,7 @@
     "lastUpdated": "2026-11-12T01:27:19Z",
     "mainLanguage": "Python",
     "license": "AGPL-3.0",
-    "openIssues": 2,
+    "openIssues": 1,
     "platforms": [
       "windows",
       "linux",
@@ -684,7 +684,7 @@
     "description": "A web app and search engine for Environmental Product Declarations (EPDs).",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-02T20:36:34.415Z",
+    "lastUpdated": "2026-12-04T00:11:42.395Z",
     "license": "Unknown",
     "submissionDate": "2025-06-24",
     "submitterUsername": "aduverger",
@@ -766,9 +766,9 @@
     ],
     "name": "EngineeringPaper.xyz",
     "description": "EngineeringPaper.xyz is a web app that makes it easy to create, save, and share engineering calculations.",
-    "stars": 256,
+    "stars": 257,
     "forks": 39,
-    "lastUpdated": "2026-11-23T13:57:49Z",
+    "lastUpdated": "2026-12-03T14:30:21Z",
     "license": "MIT",
     "submissionDate": "2025-07-24",
     "submitterUsername": "mgreminger",
@@ -839,7 +839,7 @@
       "web"
     ],
     "mainLanguage": "JavaScript",
-    "openIssues": 0
+    "openIssues": 1
   },
   {
     "url": "https://github.com/MagmaWorks/Taxonomy",
@@ -866,9 +866,9 @@
     "tags": [],
     "name": "engine_components",
     "description": "No description provided",
-    "stars": 769,
+    "stars": 770,
     "forks": 230,
-    "lastUpdated": "2026-12-02T02:13:09Z",
+    "lastUpdated": "2026-12-03T02:31:43Z",
     "license": "MIT",
     "submissionDate": "2025-08-14",
     "submitterUsername": "agviegas",
@@ -877,7 +877,7 @@
       "web"
     ],
     "mainLanguage": "TypeScript",
-    "openIssues": 57
+    "openIssues": 71
   },
   {
     "url": "https://github.com/c-mellueh/SOM-Toolkit",
@@ -1048,7 +1048,7 @@
       "desktop"
     ],
     "mainLanguage": "TypeScript",
-    "openIssues": 5
+    "openIssues": 3
   },
   {
     "url": "https://github.com/vinnividivicci/ifc-ids-mcp",
@@ -1063,9 +1063,9 @@
     ],
     "name": "ifc-ids-mcp",
     "description": "An MCP to create IDS files deterministically using IfcOpenShell's IfcTester",
-    "stars": 28,
+    "stars": 29,
     "forks": 5,
-    "lastUpdated": "2026-10-13T20:54:25Z",
+    "lastUpdated": "2026-12-03T07:18:46Z",
     "license": "MIT",
     "submissionDate": "2025-11-10",
     "submitterUsername": "vinnividivicci",
@@ -1096,9 +1096,9 @@
     ],
     "name": "p5.js",
     "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org",
-    "stars": 24477,
-    "forks": 3941,
-    "lastUpdated": "2026-12-02T14:36:06Z",
+    "stars": 24486,
+    "forks": 3942,
+    "lastUpdated": "2026-12-03T12:35:43Z",
     "license": "LGPL-2.1",
     "submissionDate": "2025-11-11",
     "submitterUsername": "boydhont",
@@ -1107,7 +1107,7 @@
       "web"
     ],
     "mainLanguage": "JavaScript",
-    "openIssues": 557
+    "openIssues": 559
   },
   {
     "url": "https://github.com/enji-io/enji-react-svg-drawings",
@@ -1167,7 +1167,7 @@
     "description": "Free and open source software for mathematical and engineering calculations.",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-02T20:36:34.422Z",
+    "lastUpdated": "2026-12-04T00:11:42.469Z",
     "license": "Unknown",
     "submissionDate": "2026-01-08",
     "submitterUsername": "Proektsoftbg",
