@@ -13,12 +13,12 @@
       "occt3d",
       "opencascade"
     ],
-    "stars": 3260,
-    "forks": 796,
-    "lastUpdated": "2026-12-08T07:43:33Z",
+    "stars": 3263,
+    "forks": 797,
+    "lastUpdated": "2026-12-09T09:26:00Z",
     "mainLanguage": "C++",
     "license": "LGPL-2.1",
-    "openIssues": 391,
+    "openIssues": 396,
     "platforms": [
       "windows",
       "linux",
@@ -47,7 +47,7 @@
     "lastUpdated": "2026-12-07T04:11:51Z",
     "mainLanguage": "Python",
     "license": "MIT",
-    "openIssues": 122,
+    "openIssues": 117,
     "platforms": [
       "windows",
       "linux",
@@ -75,12 +75,12 @@
       "webgpu",
       "webxr"
     ],
-    "stars": 120655,
-    "forks": 37189,
-    "lastUpdated": "2026-12-08T10:06:46Z",
+    "stars": 120742,
+    "forks": 37208,
+    "lastUpdated": "2026-12-09T10:04:35Z",
     "mainLanguage": "JavaScript",
     "license": "MIT",
-    "openIssues": 416,
+    "openIssues": 412,
     "platforms": [
       "web",
       "mobile"
@@ -100,7 +100,7 @@
     ],
     "stars": 96,
     "forks": 21,
-    "lastUpdated": "2026-11-06T01:01:06Z",
+    "lastUpdated": "2026-12-08T19:02:45Z",
     "mainLanguage": "C++",
     "license": "MIT",
     "openIssues": 10,
@@ -126,9 +126,9 @@
       "java",
       "openbim"
     ],
-    "stars": 1783,
+    "stars": 1782,
     "forks": 645,
-    "lastUpdated": "2026-12-05T12:04:59Z",
+    "lastUpdated": "2026-12-08T12:00:05Z",
     "mainLanguage": "Java",
     "license": "AGPL-3.0",
     "openIssues": 107,
@@ -155,7 +155,7 @@
       "weather"
     ],
     "stars": 242,
-    "forks": 67,
+    "forks": 68,
     "lastUpdated": "2026-12-07T04:11:26Z",
     "mainLanguage": "Python",
     "license": "AGPL-3.0",
@@ -177,12 +177,12 @@
       "qgis",
       "spatial-data"
     ],
-    "stars": 14960,
+    "stars": 14970,
     "forks": 3617,
-    "lastUpdated": "2026-12-08T07:43:42Z",
+    "lastUpdated": "2026-12-09T07:09:13Z",
     "mainLanguage": "C++",
     "license": "GPL-2.0",
-    "openIssues": 5527,
+    "openIssues": 5540,
     "platforms": [
       "windows",
       "linux",
@@ -206,9 +206,9 @@
       "rhinocommon",
       "wasm"
     ],
-    "stars": 780,
+    "stars": 781,
     "forks": 158,
-    "lastUpdated": "2026-12-07T01:29:17Z",
+    "lastUpdated": "2026-12-09T06:53:53Z",
     "mainLanguage": "C#",
     "license": "MIT",
     "openIssues": 9,
@@ -280,12 +280,12 @@
       "geometry",
       "ifcopenshell"
     ],
-    "stars": 3029,
-    "forks": 1031,
-    "lastUpdated": "2026-12-08T02:19:24Z",
+    "stars": 3035,
+    "forks": 1035,
+    "lastUpdated": "2026-12-09T08:01:52Z",
     "mainLanguage": "C++",
     "license": "LGPL-3.0",
-    "openIssues": 2220,
+    "openIssues": 2215,
     "platforms": [
       "windows",
       "linux",
@@ -684,7 +684,7 @@
     "description": "A web app and search engine for Environmental Product Declarations (EPDs).",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-08T10:11:43.450Z",
+    "lastUpdated": "2026-12-09T10:12:26.091Z",
     "license": "Unknown",
     "submissionDate": "2025-06-24",
     "submitterUsername": "aduverger",
@@ -766,9 +766,9 @@
     ],
     "name": "EngineeringPaper.xyz",
     "description": "EngineeringPaper.xyz is a web app that makes it easy to create, save, and share engineering calculations.",
-    "stars": 257,
+    "stars": 258,
     "forks": 39,
-    "lastUpdated": "2026-12-03T14:30:21Z",
+    "lastUpdated": "2026-12-09T00:20:01Z",
     "license": "MIT",
     "submissionDate": "2025-07-24",
     "submitterUsername": "mgreminger",
@@ -829,7 +829,7 @@
     "name": "awatif",
     "description": "Open-source, AI-native structural analysis and design toolset that runs in the browser",
     "stars": 196,
-    "forks": 34,
+    "forks": 35,
     "lastUpdated": "2026-12-04T17:15:17Z",
     "license": "NOASSERTION",
     "submissionDate": "2025-07-30",
@@ -867,7 +867,7 @@
     "name": "engine_components",
     "description": "No description provided",
     "stars": 774,
-    "forks": 230,
+    "forks": 231,
     "lastUpdated": "2026-12-07T19:23:54Z",
     "license": "MIT",
     "submissionDate": "2025-08-14",
@@ -877,7 +877,7 @@
       "web"
     ],
     "mainLanguage": "TypeScript",
-    "openIssues": 64
+    "openIssues": 19
   },
   {
     "url": "https://github.com/c-mellueh/SOM-Toolkit",
@@ -1048,7 +1048,7 @@
       "desktop"
     ],
     "mainLanguage": "TypeScript",
-    "openIssues": 3
+    "openIssues": 4
   },
   {
     "url": "https://github.com/vinnividivicci/ifc-ids-mcp",
@@ -1096,9 +1096,9 @@
     ],
     "name": "p5.js",
     "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org",
-    "stars": 24501,
+    "stars": 24512,
     "forks": 3946,
-    "lastUpdated": "2026-12-08T09:04:16Z",
+    "lastUpdated": "2026-12-09T08:28:22Z",
     "license": "LGPL-2.1",
     "submissionDate": "2025-11-11",
     "submitterUsername": "boydhont",
@@ -1107,7 +1107,7 @@
       "web"
     ],
     "mainLanguage": "JavaScript",
-    "openIssues": 559
+    "openIssues": 564
   },
   {
     "url": "https://github.com/enji-io/enji-react-svg-drawings",
@@ -1167,7 +1167,7 @@
     "description": "Free and open source software for mathematical and engineering calculations.",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-08T10:11:43.714Z",
+    "lastUpdated": "2026-12-09T10:12:26.083Z",
     "license": "Unknown",
     "submissionDate": "2026-01-08",
     "submitterUsername": "Proektsoftbg",
