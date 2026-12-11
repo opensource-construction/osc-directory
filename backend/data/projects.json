@@ -13,12 +13,12 @@
       "occt3d",
       "opencascade"
     ],
-    "stars": 3270,
+    "stars": 3275,
     "forks": 801,
-    "lastUpdated": "2026-12-10T11:42:43Z",
+    "lastUpdated": "2026-12-11T13:11:02Z",
     "mainLanguage": "C++",
     "license": "LGPL-2.1",
-    "openIssues": 399,
+    "openIssues": 396,
     "platforms": [
       "windows",
       "linux",
@@ -40,11 +40,12 @@
       "geometry",
       "grasshopper3d",
       "rhino3d",
-      "rpc"
+      "rpc",
+      "compas3"
     ],
     "stars": 395,
     "forks": 127,
-    "lastUpdated": "2026-12-09T15:16:52Z",
+    "lastUpdated": "2026-12-10T22:13:38Z",
     "mainLanguage": "Python",
     "license": "MIT",
     "openIssues": 120,
@@ -75,12 +76,12 @@
       "webgpu",
       "webxr"
     ],
-    "stars": 120804,
-    "forks": 37219,
-    "lastUpdated": "2026-12-10T13:15:28Z",
+    "stars": 120881,
+    "forks": 37229,
+    "lastUpdated": "2026-12-11T13:59:41Z",
     "mainLanguage": "JavaScript",
     "license": "MIT",
-    "openIssues": 405,
+    "openIssues": 406,
     "platforms": [
       "web",
       "mobile"
@@ -126,9 +127,9 @@
       "java",
       "openbim"
     ],
-    "stars": 1783,
+    "stars": 1785,
     "forks": 645,
-    "lastUpdated": "2026-12-10T08:09:28Z",
+    "lastUpdated": "2026-12-10T17:00:40Z",
     "mainLanguage": "Java",
     "license": "AGPL-3.0",
     "openIssues": 107,
@@ -154,9 +155,9 @@
       "ladybug",
       "weather"
     ],
-    "stars": 242,
+    "stars": 243,
     "forks": 68,
-    "lastUpdated": "2026-12-07T04:11:26Z",
+    "lastUpdated": "2026-12-11T10:35:25Z",
     "mainLanguage": "Python",
     "license": "AGPL-3.0",
     "openIssues": 7,
@@ -177,12 +178,12 @@
       "qgis",
       "spatial-data"
     ],
-    "stars": 14976,
+    "stars": 14982,
     "forks": 3617,
-    "lastUpdated": "2026-12-10T09:34:25Z",
+    "lastUpdated": "2026-12-11T08:50:15Z",
     "mainLanguage": "C++",
     "license": "GPL-2.0",
-    "openIssues": 5532,
+    "openIssues": 5539,
     "platforms": [
       "windows",
       "linux",
@@ -280,12 +281,12 @@
       "geometry",
       "ifcopenshell"
     ],
-    "stars": 3041,
-    "forks": 1038,
-    "lastUpdated": "2026-12-10T10:01:56Z",
+    "stars": 3047,
+    "forks": 1040,
+    "lastUpdated": "2026-12-11T03:24:03Z",
     "mainLanguage": "C++",
     "license": "LGPL-3.0",
-    "openIssues": 2227,
+    "openIssues": 2237,
     "platforms": [
       "windows",
       "linux",
@@ -684,7 +685,7 @@
     "description": "A web app and search engine for Environmental Product Declarations (EPDs).",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-10T13:32:25.698Z",
+    "lastUpdated": "2026-12-11T14:03:19.804Z",
     "license": "Unknown",
     "submissionDate": "2025-06-24",
     "submitterUsername": "aduverger",
@@ -866,9 +867,9 @@
     "tags": [],
     "name": "engine_components",
     "description": "No description provided",
-    "stars": 777,
+    "stars": 780,
     "forks": 232,
-    "lastUpdated": "2026-12-10T12:51:40Z",
+    "lastUpdated": "2026-12-11T13:11:28Z",
     "license": "MIT",
     "submissionDate": "2025-08-14",
     "submitterUsername": "agviegas",
@@ -1048,7 +1049,7 @@
       "desktop"
     ],
     "mainLanguage": "TypeScript",
-    "openIssues": 3
+    "openIssues": 4
   },
   {
     "url": "https://github.com/vinnividivicci/ifc-ids-mcp",
@@ -1096,9 +1097,9 @@
     ],
     "name": "p5.js",
     "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org",
-    "stars": 24517,
+    "stars": 24519,
     "forks": 3946,
-    "lastUpdated": "2026-12-10T13:09:17Z",
+    "lastUpdated": "2026-12-11T05:55:21Z",
     "license": "LGPL-2.1",
     "submissionDate": "2025-11-11",
     "submitterUsername": "boydhont",
@@ -1107,7 +1108,7 @@
       "web"
     ],
     "mainLanguage": "JavaScript",
-    "openIssues": 523
+    "openIssues": 524
   },
   {
     "url": "https://github.com/enji-io/enji-react-svg-drawings",
@@ -1167,7 +1168,7 @@
     "description": "Free and open source software for mathematical and engineering calculations.",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-10T13:32:25.736Z",
+    "lastUpdated": "2026-12-11T14:03:19.830Z",
     "license": "Unknown",
     "submissionDate": "2026-01-08",
     "submitterUsername": "Proektsoftbg",
