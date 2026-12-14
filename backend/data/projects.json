@@ -13,12 +13,12 @@
       "occt3d",
       "opencascade"
     ],
-    "stars": 3283,
-    "forks": 804,
-    "lastUpdated": "2026-12-13T05:33:23Z",
+    "stars": 3289,
+    "forks": 805,
+    "lastUpdated": "2026-12-14T12:46:45Z",
     "mainLanguage": "C++",
     "license": "LGPL-2.1",
-    "openIssues": 397,
+    "openIssues": 401,
     "platforms": [
       "windows",
       "linux",
@@ -76,12 +76,12 @@
       "webgpu",
       "webxr"
     ],
-    "stars": 121033,
-    "forks": 37267,
-    "lastUpdated": "2026-12-13T12:07:18Z",
+    "stars": 121146,
+    "forks": 37286,
+    "lastUpdated": "2026-12-14T12:45:41Z",
     "mainLanguage": "JavaScript",
     "license": "MIT",
-    "openIssues": 401,
+    "openIssues": 404,
     "platforms": [
       "web",
       "mobile"
@@ -127,9 +127,9 @@
       "java",
       "openbim"
     ],
-    "stars": 1786,
+    "stars": 1788,
     "forks": 645,
-    "lastUpdated": "2026-12-11T22:00:32Z",
+    "lastUpdated": "2026-12-14T03:33:45Z",
     "mainLanguage": "Java",
     "license": "AGPL-3.0",
     "openIssues": 107,
@@ -178,12 +178,12 @@
       "qgis",
       "spatial-data"
     ],
-    "stars": 14986,
-    "forks": 3617,
-    "lastUpdated": "2026-12-13T08:15:33Z",
+    "stars": 14997,
+    "forks": 3615,
+    "lastUpdated": "2026-12-14T11:30:02Z",
     "mainLanguage": "C++",
     "license": "GPL-2.0",
-    "openIssues": 5542,
+    "openIssues": 5543,
     "platforms": [
       "windows",
       "linux",
@@ -281,12 +281,12 @@
       "geometry",
       "ifcopenshell"
     ],
-    "stars": 3061,
-    "forks": 1041,
-    "lastUpdated": "2026-12-13T11:30:39Z",
+    "stars": 3065,
+    "forks": 1045,
+    "lastUpdated": "2026-12-14T12:04:43Z",
     "mainLanguage": "C++",
     "license": "LGPL-3.0",
-    "openIssues": 2251,
+    "openIssues": 2268,
     "platforms": [
       "windows",
       "linux",
@@ -320,9 +320,9 @@
       "webgl",
       "webgl-viewer"
     ],
-    "stars": 971,
-    "forks": 336,
-    "lastUpdated": "2026-12-11T17:54:23Z",
+    "stars": 972,
+    "forks": 337,
+    "lastUpdated": "2026-12-13T15:17:57Z",
     "mainLanguage": "HTML",
     "license": "AGPL-3.0",
     "openIssues": 185,
@@ -685,7 +685,7 @@
     "description": "A web app and search engine for Environmental Product Declarations (EPDs).",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-13T12:10:33.201Z",
+    "lastUpdated": "2026-12-14T12:59:26.407Z",
     "license": "Unknown",
     "submissionDate": "2025-06-24",
     "submitterUsername": "aduverger",
@@ -713,7 +713,7 @@
     "description": "Stylish desktop app for exploring and exporting IFC data — fast, fun, and frustration-free. ",
     "stars": 10,
     "forks": 0,
-    "lastUpdated": "2026-08-13T06:38:34Z",
+    "lastUpdated": "2026-12-14T08:12:39Z",
     "license": "GPL-3.0",
     "submissionDate": "2025-06-27",
     "submitterUsername": "IliaShkola",
@@ -878,7 +878,7 @@
       "web"
     ],
     "mainLanguage": "TypeScript",
-    "openIssues": 25
+    "openIssues": 27
   },
   {
     "url": "https://github.com/c-mellueh/SOM-Toolkit",
@@ -946,9 +946,9 @@
     ],
     "name": "RevitAddInManager",
     "description": "Revit AddinManager update .NET assemblies without restart Revit for developer.",
-    "stars": 522,
+    "stars": 523,
     "forks": 86,
-    "lastUpdated": "2026-12-10T09:53:20Z",
+    "lastUpdated": "2026-12-14T02:19:01Z",
     "license": "MIT",
     "submissionDate": "2025-08-31",
     "submitterUsername": "chuongmep",
@@ -1049,7 +1049,7 @@
       "desktop"
     ],
     "mainLanguage": "TypeScript",
-    "openIssues": 5
+    "openIssues": 4
   },
   {
     "url": "https://github.com/vinnividivicci/ifc-ids-mcp",
@@ -1097,9 +1097,9 @@
     ],
     "name": "p5.js",
     "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org",
-    "stars": 24527,
-    "forks": 3950,
-    "lastUpdated": "2026-12-13T09:50:25Z",
+    "stars": 24534,
+    "forks": 3951,
+    "lastUpdated": "2026-12-14T11:53:10Z",
     "license": "LGPL-2.1",
     "submissionDate": "2025-11-11",
     "submitterUsername": "boydhont",
@@ -1108,7 +1108,7 @@
       "web"
     ],
     "mainLanguage": "JavaScript",
-    "openIssues": 530
+    "openIssues": 529
   },
   {
     "url": "https://github.com/enji-io/enji-react-svg-drawings",
@@ -1168,7 +1168,7 @@
     "description": "Free and open source software for mathematical and engineering calculations.",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-13T12:10:33.241Z",
+    "lastUpdated": "2026-12-14T12:59:26.409Z",
     "license": "Unknown",
     "submissionDate": "2026-01-08",
     "submitterUsername": "Proektsoftbg",
