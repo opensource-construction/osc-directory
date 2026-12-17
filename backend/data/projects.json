@@ -13,12 +13,12 @@
       "occt3d",
       "opencascade"
     ],
-    "stars": 3299,
+    "stars": 3303,
     "forks": 808,
-    "lastUpdated": "2026-12-16T10:12:44Z",
+    "lastUpdated": "2026-12-17T04:15:35Z",
     "mainLanguage": "C++",
     "license": "LGPL-2.1",
-    "openIssues": 405,
+    "openIssues": 403,
     "platforms": [
       "windows",
       "linux",
@@ -43,9 +43,9 @@
       "rpc",
       "compas3"
     ],
-    "stars": 396,
+    "stars": 395,
     "forks": 126,
-    "lastUpdated": "2026-12-11T15:45:34Z",
+    "lastUpdated": "2026-12-16T12:35:30Z",
     "mainLanguage": "Python",
     "license": "MIT",
     "openIssues": 121,
@@ -76,12 +76,12 @@
       "webgpu",
       "webxr"
     ],
-    "stars": 121350,
-    "forks": 37312,
-    "lastUpdated": "2026-12-16T11:00:48Z",
+    "stars": 121424,
+    "forks": 37326,
+    "lastUpdated": "2026-12-17T04:47:33Z",
     "mainLanguage": "JavaScript",
     "license": "MIT",
-    "openIssues": 403,
+    "openIssues": 405,
     "platforms": [
       "web",
       "mobile"
@@ -129,7 +129,7 @@
     ],
     "stars": 1790,
     "forks": 645,
-    "lastUpdated": "2026-12-16T07:09:32Z",
+    "lastUpdated": "2026-12-16T23:33:23Z",
     "mainLanguage": "Java",
     "license": "AGPL-3.0",
     "openIssues": 107,
@@ -178,12 +178,12 @@
       "qgis",
       "spatial-data"
     ],
-    "stars": 15010,
+    "stars": 15015,
     "forks": 3618,
-    "lastUpdated": "2026-12-16T10:39:37Z",
+    "lastUpdated": "2026-12-17T02:21:08Z",
     "mainLanguage": "C++",
     "license": "GPL-2.0",
-    "openIssues": 5561,
+    "openIssues": 5567,
     "platforms": [
       "windows",
       "linux",
@@ -207,9 +207,9 @@
       "rhinocommon",
       "wasm"
     ],
-    "stars": 783,
+    "stars": 782,
     "forks": 158,
-    "lastUpdated": "2026-12-14T16:52:23Z",
+    "lastUpdated": "2026-12-16T12:35:31Z",
     "mainLanguage": "C#",
     "license": "MIT",
     "openIssues": 11,
@@ -281,12 +281,12 @@
       "geometry",
       "ifcopenshell"
     ],
-    "stars": 3071,
-    "forks": 1047,
-    "lastUpdated": "2026-12-16T07:48:02Z",
+    "stars": 3074,
+    "forks": 1049,
+    "lastUpdated": "2026-12-16T22:25:47Z",
     "mainLanguage": "C++",
     "license": "LGPL-3.0",
-    "openIssues": 2273,
+    "openIssues": 2280,
     "platforms": [
       "windows",
       "linux",
@@ -685,7 +685,7 @@
     "description": "A web app and search engine for Environmental Product Declarations (EPDs).",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-16T11:17:29.615Z",
+    "lastUpdated": "2026-12-17T04:59:40.675Z",
     "license": "Unknown",
     "submissionDate": "2025-06-24",
     "submitterUsername": "aduverger",
@@ -869,7 +869,7 @@
     "description": "No description provided",
     "stars": 784,
     "forks": 233,
-    "lastUpdated": "2026-12-15T07:40:07Z",
+    "lastUpdated": "2026-12-17T04:23:04Z",
     "license": "MIT",
     "submissionDate": "2025-08-14",
     "submitterUsername": "agviegas",
@@ -1049,7 +1049,7 @@
       "desktop"
     ],
     "mainLanguage": "TypeScript",
-    "openIssues": 5
+    "openIssues": 6
   },
   {
     "url": "https://github.com/vinnividivicci/ifc-ids-mcp",
@@ -1097,9 +1097,9 @@
     ],
     "name": "p5.js",
     "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org",
-    "stars": 24544,
-    "forks": 3955,
-    "lastUpdated": "2026-12-16T10:51:40Z",
+    "stars": 24545,
+    "forks": 3957,
+    "lastUpdated": "2026-12-17T01:54:37Z",
     "license": "LGPL-2.1",
     "submissionDate": "2025-11-11",
     "submitterUsername": "boydhont",
@@ -1108,7 +1108,7 @@
       "web"
     ],
     "mainLanguage": "JavaScript",
-    "openIssues": 535
+    "openIssues": 537
   },
   {
     "url": "https://github.com/enji-io/enji-react-svg-drawings",
@@ -1168,7 +1168,7 @@
     "description": "Free and open source software for mathematical and engineering calculations.",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-16T11:17:29.689Z",
+    "lastUpdated": "2026-12-17T04:59:40.674Z",
     "license": "Unknown",
     "submissionDate": "2026-01-08",
     "submitterUsername": "Proektsoftbg",
