@@ -13,9 +13,9 @@
       "occt3d",
       "opencascade"
     ],
-    "stars": 3307,
-    "forks": 808,
-    "lastUpdated": "2026-12-18T02:40:57Z",
+    "stars": 3311,
+    "forks": 809,
+    "lastUpdated": "2026-12-19T02:24:04Z",
     "mainLanguage": "C++",
     "license": "LGPL-2.1",
     "openIssues": 408,
@@ -48,7 +48,7 @@
     "lastUpdated": "2026-12-16T12:35:30Z",
     "mainLanguage": "Python",
     "license": "MIT",
-    "openIssues": 125,
+    "openIssues": 122,
     "platforms": [
       "windows",
       "linux",
@@ -76,12 +76,12 @@
       "webgpu",
       "webxr"
     ],
-    "stars": 121536,
-    "forks": 37341,
-    "lastUpdated": "2026-12-18T04:25:32Z",
+    "stars": 121637,
+    "forks": 37363,
+    "lastUpdated": "2026-12-19T03:33:05Z",
     "mainLanguage": "JavaScript",
     "license": "MIT",
-    "openIssues": 400,
+    "openIssues": 395,
     "platforms": [
       "web",
       "mobile"
@@ -100,7 +100,7 @@
       "voxelization"
     ],
     "stars": 96,
-    "forks": 21,
+    "forks": 22,
     "lastUpdated": "2026-12-08T19:02:45Z",
     "mainLanguage": "C++",
     "license": "MIT",
@@ -129,7 +129,7 @@
     ],
     "stars": 1791,
     "forks": 646,
-    "lastUpdated": "2026-12-17T19:56:01Z",
+    "lastUpdated": "2026-12-18T18:56:20Z",
     "mainLanguage": "Java",
     "license": "AGPL-3.0",
     "openIssues": 108,
@@ -178,12 +178,12 @@
       "qgis",
       "spatial-data"
     ],
-    "stars": 15017,
-    "forks": 3618,
-    "lastUpdated": "2026-12-17T18:43:00Z",
+    "stars": 15022,
+    "forks": 3619,
+    "lastUpdated": "2026-12-18T21:52:18Z",
     "mainLanguage": "C++",
     "license": "GPL-2.0",
-    "openIssues": 5571,
+    "openIssues": 5570,
     "platforms": [
       "windows",
       "linux",
@@ -281,12 +281,12 @@
       "geometry",
       "ifcopenshell"
     ],
-    "stars": 3080,
-    "forks": 1051,
-    "lastUpdated": "2026-12-18T03:44:57Z",
+    "stars": 3084,
+    "forks": 1053,
+    "lastUpdated": "2026-12-19T02:15:57Z",
     "mainLanguage": "C++",
     "license": "LGPL-3.0",
-    "openIssues": 2287,
+    "openIssues": 2278,
     "platforms": [
       "windows",
       "linux",
@@ -685,7 +685,7 @@
     "description": "A web app and search engine for Environmental Product Declarations (EPDs).",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-18T04:25:51.484Z",
+    "lastUpdated": "2026-12-19T04:19:49.761Z",
     "license": "Unknown",
     "submissionDate": "2025-06-24",
     "submitterUsername": "aduverger",
@@ -868,7 +868,7 @@
     "name": "engine_components",
     "description": "No description provided",
     "stars": 785,
-    "forks": 233,
+    "forks": 234,
     "lastUpdated": "2026-12-17T21:48:42Z",
     "license": "MIT",
     "submissionDate": "2025-08-14",
@@ -878,7 +878,7 @@
       "web"
     ],
     "mainLanguage": "TypeScript",
-    "openIssues": 28
+    "openIssues": 29
   },
   {
     "url": "https://github.com/c-mellueh/SOM-Toolkit",
@@ -947,7 +947,7 @@
     "name": "RevitAddInManager",
     "description": "Revit AddinManager update .NET assemblies without restart Revit for developer.",
     "stars": 524,
-    "forks": 86,
+    "forks": 87,
     "lastUpdated": "2026-12-15T08:28:10Z",
     "license": "MIT",
     "submissionDate": "2025-08-31",
@@ -1097,9 +1097,9 @@
     ],
     "name": "p5.js",
     "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org",
-    "stars": 24550,
-    "forks": 3967,
-    "lastUpdated": "2026-12-17T23:44:44Z",
+    "stars": 24556,
+    "forks": 3968,
+    "lastUpdated": "2026-12-19T02:18:22Z",
     "license": "LGPL-2.1",
     "submissionDate": "2025-11-11",
     "submitterUsername": "boydhont",
@@ -1108,7 +1108,7 @@
       "web"
     ],
     "mainLanguage": "JavaScript",
-    "openIssues": 542
+    "openIssues": 540
   },
   {
     "url": "https://github.com/enji-io/enji-react-svg-drawings",
@@ -1168,7 +1168,7 @@
     "description": "Free and open source software for mathematical and engineering calculations.",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-18T04:25:51.434Z",
+    "lastUpdated": "2026-12-19T04:19:49.784Z",
     "license": "Unknown",
     "submissionDate": "2026-01-08",
     "submitterUsername": "Proektsoftbg",
