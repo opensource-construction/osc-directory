@@ -13,9 +13,9 @@
       "occt3d",
       "opencascade"
     ],
-    "stars": 3317,
-    "forks": 810,
-    "lastUpdated": "2026-12-20T00:04:29Z",
+    "stars": 3320,
+    "forks": 809,
+    "lastUpdated": "2026-12-21T01:18:25Z",
     "mainLanguage": "C++",
     "license": "LGPL-2.1",
     "openIssues": 401,
@@ -44,11 +44,11 @@
       "compas3"
     ],
     "stars": 395,
-    "forks": 127,
+    "forks": 128,
     "lastUpdated": "2026-12-16T12:35:30Z",
     "mainLanguage": "Python",
     "license": "MIT",
-    "openIssues": 123,
+    "openIssues": 122,
     "platforms": [
       "windows",
       "linux",
@@ -76,12 +76,12 @@
       "webgpu",
       "webxr"
     ],
-    "stars": 121730,
-    "forks": 37377,
-    "lastUpdated": "2026-12-20T03:55:46Z",
+    "stars": 121843,
+    "forks": 37396,
+    "lastUpdated": "2026-12-21T04:26:34Z",
     "mainLanguage": "JavaScript",
     "license": "MIT",
-    "openIssues": 396,
+    "openIssues": 406,
     "platforms": [
       "web",
       "mobile"
@@ -99,9 +99,9 @@
       "ifc",
       "voxelization"
     ],
-    "stars": 96,
+    "stars": 97,
     "forks": 22,
-    "lastUpdated": "2026-12-08T19:02:45Z",
+    "lastUpdated": "2026-12-20T17:46:57Z",
     "mainLanguage": "C++",
     "license": "MIT",
     "openIssues": 10,
@@ -178,12 +178,12 @@
       "qgis",
       "spatial-data"
     ],
-    "stars": 15024,
+    "stars": 15026,
     "forks": 3619,
-    "lastUpdated": "2026-12-20T00:04:21Z",
+    "lastUpdated": "2026-12-21T04:15:55Z",
     "mainLanguage": "C++",
     "license": "GPL-2.0",
-    "openIssues": 5572,
+    "openIssues": 5573,
     "platforms": [
       "windows",
       "linux",
@@ -281,12 +281,12 @@
       "geometry",
       "ifcopenshell"
     ],
-    "stars": 3088,
-    "forks": 1054,
-    "lastUpdated": "2026-12-19T19:30:39Z",
+    "stars": 3095,
+    "forks": 1057,
+    "lastUpdated": "2026-12-21T04:11:10Z",
     "mainLanguage": "C++",
     "license": "LGPL-3.0",
-    "openIssues": 2268,
+    "openIssues": 2271,
     "platforms": [
       "windows",
       "linux",
@@ -685,7 +685,7 @@
     "description": "A web app and search engine for Environmental Product Declarations (EPDs).",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-20T04:00:35.973Z",
+    "lastUpdated": "2026-12-21T04:33:14.383Z",
     "license": "Unknown",
     "submissionDate": "2025-06-24",
     "submitterUsername": "aduverger",
@@ -1097,9 +1097,9 @@
     ],
     "name": "p5.js",
     "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org",
-    "stars": 24558,
-    "forks": 3970,
-    "lastUpdated": "2026-12-20T01:35:03Z",
+    "stars": 24567,
+    "forks": 3973,
+    "lastUpdated": "2026-12-21T03:38:02Z",
     "license": "LGPL-2.1",
     "submissionDate": "2025-11-11",
     "submitterUsername": "boydhont",
@@ -1108,7 +1108,7 @@
       "web"
     ],
     "mainLanguage": "JavaScript",
-    "openIssues": 538
+    "openIssues": 543
   },
   {
     "url": "https://github.com/enji-io/enji-react-svg-drawings",
@@ -1168,7 +1168,7 @@
     "description": "Free and open source software for mathematical and engineering calculations.",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-20T04:00:35.957Z",
+    "lastUpdated": "2026-12-21T04:33:14.409Z",
     "license": "Unknown",
     "submissionDate": "2026-01-08",
     "submitterUsername": "Proektsoftbg",
