@@ -13,12 +13,12 @@
       "occt3d",
       "opencascade"
     ],
-    "stars": 3331,
+    "stars": 3337,
     "forks": 811,
-    "lastUpdated": "2026-12-23T13:36:49Z",
+    "lastUpdated": "2026-12-25T03:21:46Z",
     "mainLanguage": "C++",
     "license": "LGPL-2.1",
-    "openIssues": 418,
+    "openIssues": 416,
     "platforms": [
       "windows",
       "linux",
@@ -44,11 +44,11 @@
       "compas3"
     ],
     "stars": 395,
-    "forks": 127,
+    "forks": 129,
     "lastUpdated": "2026-12-16T12:35:30Z",
     "mainLanguage": "Python",
     "license": "MIT",
-    "openIssues": 123,
+    "openIssues": 126,
     "platforms": [
       "windows",
       "linux",
@@ -76,12 +76,12 @@
       "webgpu",
       "webxr"
     ],
-    "stars": 122376,
-    "forks": 37475,
-    "lastUpdated": "2026-12-24T05:10:41Z",
+    "stars": 122576,
+    "forks": 37492,
+    "lastUpdated": "2026-12-25T04:18:06Z",
     "mainLanguage": "JavaScript",
     "license": "MIT",
-    "openIssues": 411,
+    "openIssues": 412,
     "platforms": [
       "web",
       "mobile"
@@ -127,9 +127,9 @@
       "java",
       "openbim"
     ],
-    "stars": 1794,
+    "stars": 1793,
     "forks": 645,
-    "lastUpdated": "2026-12-22T18:51:11Z",
+    "lastUpdated": "2026-12-24T14:16:10Z",
     "mainLanguage": "Java",
     "license": "AGPL-3.0",
     "openIssues": 107,
@@ -178,12 +178,12 @@
       "qgis",
       "spatial-data"
     ],
-    "stars": 15044,
-    "forks": 3627,
-    "lastUpdated": "2026-12-24T05:14:32Z",
+    "stars": 15050,
+    "forks": 3628,
+    "lastUpdated": "2026-12-25T03:30:50Z",
     "mainLanguage": "C++",
     "license": "GPL-2.0",
-    "openIssues": 5584,
+    "openIssues": 5590,
     "platforms": [
       "windows",
       "linux",
@@ -281,12 +281,12 @@
       "geometry",
       "ifcopenshell"
     ],
-    "stars": 3108,
-    "forks": 1059,
-    "lastUpdated": "2026-12-24T05:02:29Z",
+    "stars": 3111,
+    "forks": 1061,
+    "lastUpdated": "2026-12-25T02:40:48Z",
     "mainLanguage": "C++",
     "license": "LGPL-3.0",
-    "openIssues": 2272,
+    "openIssues": 2276,
     "platforms": [
       "windows",
       "linux",
@@ -320,9 +320,9 @@
       "webgl",
       "webgl-viewer"
     ],
-    "stars": 977,
+    "stars": 978,
     "forks": 337,
-    "lastUpdated": "2026-12-24T01:41:29Z",
+    "lastUpdated": "2026-12-24T14:52:40Z",
     "mainLanguage": "HTML",
     "license": "AGPL-3.0",
     "openIssues": 186,
@@ -569,7 +569,7 @@
     "submissionDate": "2025-06-24",
     "submitterUsername": "louistrue",
     "mainLanguage": "TypeScript",
-    "openIssues": 3,
+    "openIssues": 1,
     "platforms": [
       "web"
     ],
@@ -685,7 +685,7 @@
     "description": "A web app and search engine for Environmental Product Declarations (EPDs).",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-24T05:17:37.917Z",
+    "lastUpdated": "2026-12-25T04:59:59.897Z",
     "license": "Unknown",
     "submissionDate": "2025-06-24",
     "submitterUsername": "aduverger",
@@ -868,7 +868,7 @@
     "name": "engine_components",
     "description": "No description provided",
     "stars": 785,
-    "forks": 237,
+    "forks": 236,
     "lastUpdated": "2026-12-17T21:48:42Z",
     "license": "MIT",
     "submissionDate": "2025-08-14",
@@ -1097,9 +1097,9 @@
     ],
     "name": "p5.js",
     "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org",
-    "stars": 24599,
+    "stars": 24606,
     "forks": 3987,
-    "lastUpdated": "2026-12-24T05:03:12Z",
+    "lastUpdated": "2026-12-25T02:26:15Z",
     "license": "LGPL-2.1",
     "submissionDate": "2025-11-11",
     "submitterUsername": "boydhont",
@@ -1108,7 +1108,7 @@
       "web"
     ],
     "mainLanguage": "JavaScript",
-    "openIssues": 553
+    "openIssues": 559
   },
   {
     "url": "https://github.com/enji-io/enji-react-svg-drawings",
@@ -1168,7 +1168,7 @@
     "description": "Free and open source software for mathematical and engineering calculations.",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-24T05:17:37.918Z",
+    "lastUpdated": "2026-12-25T04:59:59.978Z",
     "license": "Unknown",
     "submissionDate": "2026-01-08",
     "submitterUsername": "Proektsoftbg",
