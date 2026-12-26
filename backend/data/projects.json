@@ -13,12 +13,12 @@
       "occt3d",
       "opencascade"
     ],
-    "stars": 3337,
-    "forks": 811,
-    "lastUpdated": "2026-12-25T03:21:46Z",
+    "stars": 3345,
+    "forks": 814,
+    "lastUpdated": "2026-12-26T02:14:58Z",
     "mainLanguage": "C++",
     "license": "LGPL-2.1",
-    "openIssues": 416,
+    "openIssues": 432,
     "platforms": [
       "windows",
       "linux",
@@ -76,12 +76,12 @@
       "webgpu",
       "webxr"
     ],
-    "stars": 122576,
-    "forks": 37492,
-    "lastUpdated": "2026-12-25T04:18:06Z",
+    "stars": 122710,
+    "forks": 37510,
+    "lastUpdated": "2026-12-26T04:43:55Z",
     "mainLanguage": "JavaScript",
     "license": "MIT",
-    "openIssues": 412,
+    "openIssues": 413,
     "platforms": [
       "web",
       "mobile"
@@ -156,11 +156,11 @@
       "weather"
     ],
     "stars": 244,
-    "forks": 68,
+    "forks": 69,
     "lastUpdated": "2026-12-19T14:46:08Z",
     "mainLanguage": "Python",
     "license": "AGPL-3.0",
-    "openIssues": 8,
+    "openIssues": 9,
     "platforms": [
       "windows",
       "linux",
@@ -178,12 +178,12 @@
       "qgis",
       "spatial-data"
     ],
-    "stars": 15050,
+    "stars": 15054,
     "forks": 3628,
-    "lastUpdated": "2026-12-25T03:30:50Z",
+    "lastUpdated": "2026-12-25T13:29:04Z",
     "mainLanguage": "C++",
     "license": "GPL-2.0",
-    "openIssues": 5590,
+    "openIssues": 5589,
     "platforms": [
       "windows",
       "linux",
@@ -281,12 +281,12 @@
       "geometry",
       "ifcopenshell"
     ],
-    "stars": 3111,
-    "forks": 1061,
-    "lastUpdated": "2026-12-25T02:40:48Z",
+    "stars": 3117,
+    "forks": 1063,
+    "lastUpdated": "2026-12-26T03:37:58Z",
     "mainLanguage": "C++",
     "license": "LGPL-3.0",
-    "openIssues": 2276,
+    "openIssues": 2287,
     "platforms": [
       "windows",
       "linux",
@@ -378,9 +378,9 @@
       "energyplus",
       "honeybee"
     ],
-    "stars": 38,
+    "stars": 39,
     "forks": 28,
-    "lastUpdated": "2026-12-04T06:02:53Z",
+    "lastUpdated": "2026-12-26T03:19:06Z",
     "mainLanguage": "Python",
     "license": "AGPL-3.0",
     "openIssues": 21,
@@ -685,7 +685,7 @@
     "description": "A web app and search engine for Environmental Product Declarations (EPDs).",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-25T04:59:59.897Z",
+    "lastUpdated": "2026-12-26T04:58:49.022Z",
     "license": "Unknown",
     "submissionDate": "2025-06-24",
     "submitterUsername": "aduverger",
@@ -768,7 +768,7 @@
     "name": "EngineeringPaper.xyz",
     "description": "EngineeringPaper.xyz is a web app that makes it easy to create, save, and share engineering calculations.",
     "stars": 261,
-    "forks": 40,
+    "forks": 41,
     "lastUpdated": "2026-12-22T18:59:15Z",
     "license": "MIT",
     "submissionDate": "2025-07-24",
@@ -957,7 +957,7 @@
       "windows"
     ],
     "mainLanguage": "C#",
-    "openIssues": 4
+    "openIssues": 3
   },
   {
     "url": "https://github.com/vykrum/Hywe",
@@ -1097,9 +1097,9 @@
     ],
     "name": "p5.js",
     "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org",
-    "stars": 24606,
-    "forks": 3987,
-    "lastUpdated": "2026-12-25T02:26:15Z",
+    "stars": 24614,
+    "forks": 3989,
+    "lastUpdated": "2026-12-26T04:33:59Z",
     "license": "LGPL-2.1",
     "submissionDate": "2025-11-11",
     "submitterUsername": "boydhont",
@@ -1108,7 +1108,7 @@
       "web"
     ],
     "mainLanguage": "JavaScript",
-    "openIssues": 559
+    "openIssues": 565
   },
   {
     "url": "https://github.com/enji-io/enji-react-svg-drawings",
@@ -1168,7 +1168,7 @@
     "description": "Free and open source software for mathematical and engineering calculations.",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-25T04:59:59.978Z",
+    "lastUpdated": "2026-12-26T04:58:49.064Z",
     "license": "Unknown",
     "submissionDate": "2026-01-08",
     "submitterUsername": "Proektsoftbg",
