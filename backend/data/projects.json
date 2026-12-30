@@ -13,12 +13,12 @@
       "occt3d",
       "opencascade"
     ],
-    "stars": 3362,
-    "forks": 818,
-    "lastUpdated": "2026-12-29T05:35:09Z",
+    "stars": 3367,
+    "forks": 820,
+    "lastUpdated": "2026-12-30T01:21:35Z",
     "mainLanguage": "C++",
     "license": "LGPL-2.1",
-    "openIssues": 441,
+    "openIssues": 442,
     "platforms": [
       "windows",
       "linux",
@@ -76,12 +76,12 @@
       "webgpu",
       "webxr"
     ],
-    "stars": 123266,
-    "forks": 37597,
-    "lastUpdated": "2026-12-29T06:11:44Z",
+    "stars": 123407,
+    "forks": 37616,
+    "lastUpdated": "2026-12-30T05:22:21Z",
     "mainLanguage": "JavaScript",
     "license": "MIT",
-    "openIssues": 418,
+    "openIssues": 415,
     "platforms": [
       "web",
       "mobile"
@@ -128,7 +128,7 @@
       "openbim"
     ],
     "stars": 1795,
-    "forks": 645,
+    "forks": 644,
     "lastUpdated": "2026-12-28T00:42:32Z",
     "mainLanguage": "Java",
     "license": "AGPL-3.0",
@@ -160,7 +160,7 @@
     "lastUpdated": "2026-12-19T14:46:08Z",
     "mainLanguage": "Python",
     "license": "AGPL-3.0",
-    "openIssues": 10,
+    "openIssues": 8,
     "platforms": [
       "windows",
       "linux",
@@ -178,12 +178,12 @@
       "qgis",
       "spatial-data"
     ],
-    "stars": 15063,
-    "forks": 3631,
-    "lastUpdated": "2026-12-29T00:51:18Z",
+    "stars": 15065,
+    "forks": 3629,
+    "lastUpdated": "2026-12-30T04:20:12Z",
     "mainLanguage": "C++",
     "license": "GPL-2.0",
-    "openIssues": 5593,
+    "openIssues": 5594,
     "platforms": [
       "windows",
       "linux",
@@ -281,12 +281,12 @@
       "geometry",
       "ifcopenshell"
     ],
-    "stars": 3156,
+    "stars": 3160,
     "forks": 1074,
-    "lastUpdated": "2026-12-29T06:11:27Z",
+    "lastUpdated": "2026-12-30T01:15:05Z",
     "mainLanguage": "C++",
     "license": "LGPL-3.0",
-    "openIssues": 2303,
+    "openIssues": 2300,
     "platforms": [
       "windows",
       "linux",
@@ -378,12 +378,12 @@
       "energyplus",
       "honeybee"
     ],
-    "stars": 47,
+    "stars": 48,
     "forks": 29,
-    "lastUpdated": "2026-12-28T22:27:29Z",
+    "lastUpdated": "2026-12-29T18:45:39Z",
     "mainLanguage": "Python",
     "license": "AGPL-3.0",
-    "openIssues": 21,
+    "openIssues": 19,
     "platforms": [
       "windows",
       "linux",
@@ -685,7 +685,7 @@
     "description": "A web app and search engine for Environmental Product Declarations (EPDs).",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-29T06:19:12.917Z",
+    "lastUpdated": "2026-12-30T05:26:20.962Z",
     "license": "Unknown",
     "submissionDate": "2025-06-24",
     "submitterUsername": "aduverger",
@@ -868,7 +868,7 @@
     "name": "engine_components",
     "description": "No description provided",
     "stars": 796,
-    "forks": 237,
+    "forks": 240,
     "lastUpdated": "2026-12-28T02:21:12Z",
     "license": "MIT",
     "submissionDate": "2025-08-14",
@@ -878,7 +878,7 @@
       "web"
     ],
     "mainLanguage": "TypeScript",
-    "openIssues": 28
+    "openIssues": 29
   },
   {
     "url": "https://github.com/c-mellueh/SOM-Toolkit",
@@ -1097,9 +1097,9 @@
     ],
     "name": "p5.js",
     "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org",
-    "stars": 24649,
-    "forks": 4003,
-    "lastUpdated": "2026-12-29T05:36:01Z",
+    "stars": 24657,
+    "forks": 4008,
+    "lastUpdated": "2026-12-30T04:57:43Z",
     "license": "LGPL-2.1",
     "submissionDate": "2025-11-11",
     "submitterUsername": "boydhont",
@@ -1108,7 +1108,7 @@
       "web"
     ],
     "mainLanguage": "JavaScript",
-    "openIssues": 568
+    "openIssues": 563
   },
   {
     "url": "https://github.com/enji-io/enji-react-svg-drawings",
@@ -1120,9 +1120,9 @@
     ],
     "name": "enji-react-svg-drawings",
     "description": "This repository demonstrates how React can be used to create SVG-based drawings for construction and manufacturing applications.",
-    "stars": 17,
+    "stars": 18,
     "forks": 0,
-    "lastUpdated": "2026-10-08T13:15:52Z",
+    "lastUpdated": "2026-12-30T00:58:29Z",
     "license": "Unknown",
     "submissionDate": "2025-11-25",
     "submitterUsername": "viktar-b",
@@ -1168,7 +1168,7 @@
     "description": "Free and open source software for mathematical and engineering calculations.",
     "stars": 0,
     "forks": 0,
-    "lastUpdated": "2026-12-29T06:19:13.003Z",
+    "lastUpdated": "2026-12-30T05:26:20.981Z",
     "license": "Unknown",
     "submissionDate": "2026-01-08",
     "submitterUsername": "Proektsoftbg",
